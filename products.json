@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Quạt Hút Gió Vuông Công Nghiệp Vinasumo Pro",
+    "slug": "quat-hut-gio-vuong-vinasumo-pro",
+    "category": "Quạt Hút Vuông",
+    "images": ["https://quatcongnghiepthienma.vn/wp-content/uploads/2021/04/quat-thong-gio-vuong-cong-nghiep.jpg"],
+    "price": "Liên hệ báo giá",
+    "short_description": "Giải pháp thông gió nhà xưởng tối ưu, lưu lượng gió cực đại 44.500 m3/h.",
+    "description": "Dòng quạt hút vuông Vinasumo được chế tạo với cánh Inox 430 chống ăn mòn và motor lõi đồng 100%. Thiết kế khung mạ kẽm dày giúp chịu đựng môi trường khắc nghiệt. Tiết kiệm 20% điện năng so với các dòng quạt thông thường.",
+    "specifications": {
+      "Kích thước": "1380x1380x400mm",
+      "Lưu lượng": "44.500 m3/h",
+      "Công suất": "1.1 kW",
+      "Điện áp": "380V / 220V",
+      "Độ ồn": "≤70 dB"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Máy Làm Mát Công Nghiệp TM-18TA Vinasumo",
+    "slug": "may-lam-mat-tm-18ta-vinasumo",
+    "category": "Máy Làm Mát",
+    "images": ["https://quatcongnghiepthienma.vn/wp-content/uploads/2021/04/may-lam-mat-tm-18ta-da-sa.jpg"],
+    "price": "Giá gốc tại xưởng",
+    "short_description": "Hạ nhiệt tức thì 5-10°C cho diện tích 100-150m2.",
+    "description": "Sử dụng công nghệ làm mát bằng hơi nước tự nhiên, không phun sương, không làm hỏng thiết bị điện tử. TM-18TA là lựa chọn hàng đầu cho các xưởng may, nhà hàng và không gian mở.",
+    "specifications": {
+      "Lưu lượng gió": "18.000 m3/h",
+      "Công suất": "1.1 kW",
+      "Diện tích làm mát": "100 - 150 m2",
+      "Dung tích bình nước": "40 Lít",
+      "Kiểu gió": "Thổi thẳng / Di động"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Quạt Ly Tâm Trung Áp Vinasumo",
+    "slug": "quat-ly-tam-trung-ap-vinasumo",
+    "category": "Quạt Ly Tâm",
+    "images": ["https://quatcongnghiepthienma.vn/wp-content/uploads/2021/03/quat-ly-tam-trung-ap-truc-tiep.jpg"],
+    "price": "Liên hệ ngay",
+    "short_description": "Chuyên dụng hút mùi sơn, bụi gỗ và xử lý khí thải độc hại.",
+    "description": "Cánh quạt cân bằng động kỹ thuật số, vỏ thép sơn tĩnh điện. Áp suất cao phù hợp cho hệ thống đường ống dài và tháp hấp phụ carbon.",
+    "specifications": {
+      "Loại": "Ly tâm trung áp",
+      "Vật liệu": "Thép CT3",
+      "Motor": "Toàn Phát / Teco",
+      "Ứng dụng": "Hút mùi sơn, VOC"
+    }
+  }
+]
